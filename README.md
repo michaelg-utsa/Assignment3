@@ -1,6 +1,6 @@
 # Assignment 3: Sequential Instruction Tuning of a Small LLM
 
-**LLM & Agentic Systems — UTSA**  
+**Natural Language Processing — UTSA**  
 
 ---
 
