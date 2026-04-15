@@ -1,0 +1,27 @@
+=== Job started: Tue Apr  7 13:36:42 CDT 2026 ===
+Node: gpu007
+Job ID: 724314
+CUDA module not found, relying on conda env
+=== Environment info ===
+CUDA available: True
+GPU: Tesla V100S-PCIE-32GB
+=== Preparing Alpaca data ===
+Loading dataset: yahma/alpaca-cleaned
+Raw examples: 51760
+After filtering: 51089 examples
+
+Saved 50989 training examples → data/alpaca_train.jsonl
+Saved 100 held-out eval examples → data/alpaca_eval_held_out.jsonl
+
+Do NOT use the eval file for training at any point.
+=== Starting Stage 1 training ===
+=== Stage 1: Alpaca Fine-Tuning ===
+Student model: microsoft/Phi-3.5-mini-instruct
+Epochs: 2, LR: 2e-05
+
+Loading training data from: data/alpaca_train.jsonl
+Training examples: 50989
+
+Loading model: microsoft/Phi-3.5-mini-instruct
+
+=== Starting Stage 1 training ===

@@ -1,0 +1,29 @@
+Compare these two responses to the following prompt:
+
+Instruction: {instruction}
+{input_block}
+
+Response A:
+{response_a}
+
+Response B:
+{response_b}
+
+Score each response from 1-5 on each dimension. Then select a winner.
+
+Return only this JSON object:
+{{
+  "instruction_following_a": <integer 1-5>,
+  "instruction_following_b": <integer 1-5>,
+  "correctness_a": <integer 1-5>,
+  "correctness_b": <integer 1-5>,
+  "clarity_a": <integer 1-5>,
+  "clarity_b": <integer 1-5>,
+  "completeness_a": <integer 1-5>,
+  "completeness_b": <integer 1-5>,
+  {json_criterion}
+  "hallucination_risk_a": <integer 1-5, where 5 = low risk>,
+  "hallucination_risk_b": <integer 1-5, where 5 = low risk>,
+  "winner": <"A", "B", or "tie">,
+  "justification": <one sentence explaining your choice>
+}}

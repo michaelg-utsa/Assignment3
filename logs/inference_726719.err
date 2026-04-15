@@ -1,0 +1,24 @@
+This model config has set a `rope_parameters['original_max_position_embeddings']` field, to be used together with `max_position_embeddings` to determine a scaling factor. Please set the `factor` field of `rope_parameters`with this ratio instead -- we recommend the use of this field over `original_max_position_embeddings`, as it is compatible with most model architectures.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+`flash-attention` package not found, consider installing for better performance: No module named 'flash_attn'.
+Current `flash-attention` does not support `window_size`. Either upgrade or use `attn_implementation='eager'`.
+Loading weights:   0%|          | 0/195 [00:00<?, ?it/s]Loading weights:   1%|          | 1/195 [00:00<00:28,  6.91it/s]Loading weights:   1%|          | 2/195 [00:00<00:26,  7.30it/s]Loading weights:   2%|▏         | 4/195 [00:00<00:22,  8.42it/s]Loading weights:   5%|▌         | 10/195 [00:00<00:08, 21.31it/s]Loading weights:   8%|▊         | 16/195 [00:00<00:06, 28.34it/s]Loading weights:  11%|█▏        | 22/195 [00:00<00:05, 31.74it/s]Loading weights:  14%|█▍        | 28/195 [00:01<00:04, 36.66it/s]Loading weights:  17%|█▋        | 34/195 [00:01<00:03, 40.31it/s]Loading weights:  21%|██        | 40/195 [00:01<00:03, 42.93it/s]Loading weights:  24%|██▎       | 46/195 [00:01<00:03, 44.57it/s]Loading weights:  27%|██▋       | 52/195 [00:01<00:03, 45.89it/s]Loading weights:  30%|██▉       | 58/195 [00:01<00:02, 46.78it/s]Loading weights:  33%|███▎      | 64/195 [00:01<00:02, 47.46it/s]Loading weights:  36%|███▌      | 70/195 [00:01<00:02, 47.86it/s]Loading weights:  39%|███▉      | 76/195 [00:02<00:02, 48.22it/s]Loading weights:  42%|████▏     | 82/195 [00:02<00:02, 48.43it/s]Loading weights:  45%|████▌     | 88/195 [00:02<00:02, 48.67it/s]Loading weights:  48%|████▊     | 94/195 [00:02<00:02, 48.81it/s]Loading weights:  51%|█████▏    | 100/195 [00:02<00:01, 48.92it/s]Loading weights:  54%|█████▍    | 106/195 [00:02<00:01, 48.96it/s]Loading weights:  57%|█████▋    | 112/195 [00:02<00:01, 49.03it/s]Loading weights:  61%|██████    | 118/195 [00:02<00:01, 49.04it/s]Loading weights:  64%|██████▎   | 124/195 [00:02<00:01, 49.11it/s]Loading weights:  67%|██████▋   | 130/195 [00:03<00:01, 49.44it/s]Loading weights:  70%|██████▉   | 136/195 [00:03<00:01, 49.67it/s]Loading weights:  73%|███████▎  | 142/195 [00:03<00:01, 49.76it/s]Loading weights:  76%|███████▌  | 148/195 [00:03<00:00, 49.82it/s]Loading weights:  79%|███████▉  | 154/195 [00:03<00:00, 49.87it/s]Loading weights:  82%|████████▏ | 160/195 [00:03<00:00, 49.99it/s]Loading weights:  85%|████████▌ | 166/195 [00:03<00:00, 50.02it/s]Loading weights:  88%|████████▊ | 172/195 [00:03<00:00, 50.02it/s]Loading weights:  91%|█████████▏| 178/195 [00:04<00:00, 50.05it/s]Loading weights:  94%|█████████▍| 184/195 [00:04<00:00, 50.03it/s]Loading weights:  97%|█████████▋| 190/195 [00:04<00:00, 49.98it/s]Loading weights: 100%|██████████| 195/195 [00:04<00:00, 44.28it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]  0%|          | 0/50 [00:00<?, ?it/s]
+Traceback (most recent call last):
+  File "/work/vkr444/assignment3/inference.py", line 221, in <module>
+    main()
+  File "/work/vkr444/assignment3/inference.py", line 197, in main
+    alpaca_responses = generate_responses(
+  File "/work/vkr444/assignment3/inference.py", line 102, in generate_responses
+    output_ids = model.generate(
+  File "/home/vkr444/.conda/envs/llm_finetune/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/vkr444/.conda/envs/llm_finetune/lib/python3.10/site-packages/transformers/generation/utils.py", line 2543, in generate
+    result = decoding_method(
+  File "/home/vkr444/.conda/envs/llm_finetune/lib/python3.10/site-packages/transformers/generation/utils.py", line 2736, in _sample
+    outputs = self._prefill(
+  File "/home/vkr444/.conda/envs/llm_finetune/lib/python3.10/site-packages/transformers/generation/utils.py", line 3762, in _prefill
+    model_inputs = self.prepare_inputs_for_generation(
+  File "/home/vkr444/.cache/huggingface/modules/transformers_modules/microsoft/Phi_hyphen_3_dot_5_hyphen_mini_hyphen_instruct/2fe192450127e6a83f7441aef6e3ca586c338b77/modeling_phi3.py", line 1298, in prepare_inputs_for_generation
+    past_length = past_key_values.seen_tokens
+AttributeError: 'StaticCache' object has no attribute 'seen_tokens'

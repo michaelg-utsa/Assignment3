@@ -1,0 +1,28 @@
+=== Teacher data generation started: Tue Apr  7 12:42:22 CDT 2026 ===
+Node: c007
+Job ID: 724276
+CUDA module not found
+=== Generating teacher JSON dataset via UTSA API ===
+Teacher model : llama-3.3-70b-instruct-awq
+API base URL  : http://10.246.100.230/v1
+
+── Task type: json_extraction (5 prompts) ──
+
+── Task type: schema_constrained_generation (5 prompts) ──
+
+── Task type: classification (5 prompts) ──
+
+── Task type: json_repair (5 prompts) ──
+
+── Task type: tool_call (5 prompts) ──
+
+=== Generation complete ===
+  Generated : 25
+  Discarded : 0
+  Saved to  : data/teacher_json_dataset.jsonl
+
+  Training split : 20 examples → data/teacher_json_train.jsonl
+  Eval split     : 5 examples → data/json_eval_held_out.jsonl
+
+Do NOT use the eval file for training.
+=== Generation finished: Tue Apr  7 12:43:19 CDT 2026 ===

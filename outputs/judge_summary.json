@@ -1,0 +1,68 @@
+{
+  "checkpoint0_base_vs_checkpoint1_alpaca_alpaca": {
+    "total_comparisons": 99,
+    "wins_a": 37,
+    "wins_b": 41,
+    "ties": 21,
+    "win_rate_a": 0.3737,
+    "win_rate_b": 0.4141,
+    "tie_rate": 0.2121,
+    "avg_score_a": 4.6343,
+    "avg_score_b": 4.5111
+  },
+  "checkpoint0_base_vs_checkpoint1_alpaca_json": {
+    "total_comparisons": 95,
+    "wins_a": 33,
+    "wins_b": 25,
+    "ties": 37,
+    "win_rate_a": 0.3474,
+    "win_rate_b": 0.2632,
+    "tie_rate": 0.3895,
+    "avg_score_a": 4.6253,
+    "avg_score_b": 4.3453
+  },
+  "checkpoint1_alpaca_vs_checkpoint2_json_alpaca": {
+    "total_comparisons": 98,
+    "wins_a": 38,
+    "wins_b": 46,
+    "ties": 14,
+    "win_rate_a": 0.3878,
+    "win_rate_b": 0.4694,
+    "tie_rate": 0.1429,
+    "avg_score_a": 4.6408,
+    "avg_score_b": 4.3571
+  },
+  "checkpoint1_alpaca_vs_checkpoint2_json_json": {
+    "total_comparisons": 96,
+    "wins_a": 33,
+    "wins_b": 31,
+    "ties": 32,
+    "win_rate_a": 0.3438,
+    "win_rate_b": 0.3229,
+    "tie_rate": 0.3333,
+    "avg_score_a": 4.7521,
+    "avg_score_b": 4.2521
+  },
+  "checkpoint0_base_vs_checkpoint2_json_alpaca": {
+    "total_comparisons": 99,
+    "wins_a": 38,
+    "wins_b": 45,
+    "ties": 16,
+    "win_rate_a": 0.3838,
+    "win_rate_b": 0.4545,
+    "tie_rate": 0.1616,
+    "avg_score_a": 4.6525,
+    "avg_score_b": 4.3333
+  },
+  "checkpoint0_base_vs_checkpoint2_json_json": {
+    "total_comparisons": 96,
+    "wins_a": 32,
+    "wins_b": 28,
+    "ties": 36,
+    "win_rate_a": 0.3333,
+    "win_rate_b": 0.2917,
+    "tie_rate": 0.375,
+    "avg_score_a": 4.6604,
+    "avg_score_b": 4.45
+  }
+}

@@ -1,0 +1,58 @@
+=== Job started: Tue Apr  7 14:28:19 CDT 2026 ===
+Node: gpu005
+Job ID: 724335
+CUDA module not found, relying on conda env
+=== Environment info ===
+CUDA available: True
+GPU: Tesla V100S-PCIE-32GB
+=== Preparing Alpaca data ===
+Loading dataset: yahma/alpaca-cleaned
+Raw examples: 51760
+After filtering: 51089 examples
+
+Saved 10000 training examples → data/alpaca_train.jsonl
+Saved 100 held-out eval examples → data/alpaca_eval_held_out.jsonl
+
+Do NOT use the eval file for training at any point.
+=== Starting Stage 1 training ===
+=== Stage 1: Alpaca Fine-Tuning ===
+Student model: microsoft/Phi-3.5-mini-instruct
+Epochs: 2, LR: 2e-05
+
+Loading training data from: data/alpaca_train.jsonl
+Training examples: 10000
+
+Loading model: microsoft/Phi-3.5-mini-instruct
+
+=== Starting Stage 1 training ===
+{'loss': '11.72', 'grad_norm': '0.5664', 'learning_rate': '9.8e-06', 'entropy': '8.749', 'num_tokens': '1.538e+05', 'mean_token_accuracy': '8.734e-06', 'epoch': '0.08'}
+{'loss': '10.71', 'grad_norm': '0.7852', 'learning_rate': '1.98e-05', 'entropy': '8.579', 'num_tokens': '3.109e+05', 'mean_token_accuracy': '0.03128', 'epoch': '0.16'}
+{'loss': '9.087', 'grad_norm': '0.7188', 'learning_rate': '1.991e-05', 'entropy': '7.974', 'num_tokens': '4.747e+05', 'mean_token_accuracy': '0.06868', 'epoch': '0.24'}
+{'loss': '8.4', 'grad_norm': '0.5312', 'learning_rate': '1.964e-05', 'entropy': '8.125', 'num_tokens': '6.35e+05', 'mean_token_accuracy': '0.07889', 'epoch': '0.32'}
+{'loss': '8.148', 'grad_norm': '0.7461', 'learning_rate': '1.918e-05', 'entropy': '7.982', 'num_tokens': '7.984e+05', 'mean_token_accuracy': '0.08035', 'epoch': '0.4'}
+{'loss': '8.095', 'grad_norm': '0.4219', 'learning_rate': '1.856e-05', 'entropy': '7.945', 'num_tokens': '9.587e+05', 'mean_token_accuracy': '0.07946', 'epoch': '0.48'}
+{'loss': '7.99', 'grad_norm': '0.4492', 'learning_rate': '1.777e-05', 'entropy': '7.879', 'num_tokens': '1.123e+06', 'mean_token_accuracy': '0.07989', 'epoch': '0.56'}
+{'loss': '7.919', 'grad_norm': '0.3828', 'learning_rate': '1.685e-05', 'entropy': '7.818', 'num_tokens': '1.288e+06', 'mean_token_accuracy': '0.08013', 'epoch': '0.64'}
+{'loss': '7.895', 'grad_norm': '0.4043', 'learning_rate': '1.579e-05', 'entropy': '7.779', 'num_tokens': '1.449e+06', 'mean_token_accuracy': '0.0843', 'epoch': '0.72'}
+{'loss': '7.84', 'grad_norm': '0.4141', 'learning_rate': '1.462e-05', 'entropy': '7.743', 'num_tokens': '1.603e+06', 'mean_token_accuracy': '0.08407', 'epoch': '0.8'}
+{'loss': '7.832', 'grad_norm': '0.543', 'learning_rate': '1.337e-05', 'entropy': '7.736', 'num_tokens': '1.76e+06', 'mean_token_accuracy': '0.08209', 'epoch': '0.88'}
+{'loss': '7.851', 'grad_norm': '0.7305', 'learning_rate': '1.206e-05', 'entropy': '7.755', 'num_tokens': '1.932e+06', 'mean_token_accuracy': '0.07955', 'epoch': '0.96'}
+{'loss': '7.804', 'grad_norm': '0.4414', 'learning_rate': '1.071e-05', 'entropy': '7.716', 'num_tokens': '2.093e+06', 'mean_token_accuracy': '0.08023', 'epoch': '1.04'}
+{'loss': '7.809', 'grad_norm': '0.5781', 'learning_rate': '9.345e-06', 'entropy': '7.718', 'num_tokens': '2.257e+06', 'mean_token_accuracy': '0.08214', 'epoch': '1.12'}
+{'loss': '7.765', 'grad_norm': '0.5', 'learning_rate': '7.992e-06', 'entropy': '7.68', 'num_tokens': '2.416e+06', 'mean_token_accuracy': '0.08329', 'epoch': '1.2'}
+{'loss': '7.796', 'grad_norm': '0.4355', 'learning_rate': '6.677e-06', 'entropy': '7.708', 'num_tokens': '2.58e+06', 'mean_token_accuracy': '0.08265', 'epoch': '1.28'}
+{'loss': '7.804', 'grad_norm': '0.4785', 'learning_rate': '5.424e-06', 'entropy': '7.716', 'num_tokens': '2.741e+06', 'mean_token_accuracy': '0.08332', 'epoch': '1.36'}
+{'loss': '7.786', 'grad_norm': '0.4531', 'learning_rate': '4.256e-06', 'entropy': '7.709', 'num_tokens': '2.904e+06', 'mean_token_accuracy': '0.08258', 'epoch': '1.44'}
+{'loss': '7.756', 'grad_norm': '0.6953', 'learning_rate': '3.194e-06', 'entropy': '7.672', 'num_tokens': '3.06e+06', 'mean_token_accuracy': '0.08445', 'epoch': '1.52'}
+{'loss': '7.791', 'grad_norm': '0.4414', 'learning_rate': '2.26e-06', 'entropy': '7.696', 'num_tokens': '3.221e+06', 'mean_token_accuracy': '0.08437', 'epoch': '1.6'}
+{'loss': '7.77', 'grad_norm': '0.4121', 'learning_rate': '1.47e-06', 'entropy': '7.674', 'num_tokens': '3.382e+06', 'mean_token_accuracy': '0.08457', 'epoch': '1.68'}
+{'loss': '7.787', 'grad_norm': '0.334', 'learning_rate': '8.388e-07', 'entropy': '7.692', 'num_tokens': '3.545e+06', 'mean_token_accuracy': '0.08349', 'epoch': '1.76'}
+{'loss': '7.749', 'grad_norm': '0.4707', 'learning_rate': '3.782e-07', 'entropy': '7.687', 'num_tokens': '3.705e+06', 'mean_token_accuracy': '0.08413', 'epoch': '1.84'}
+{'loss': '7.757', 'grad_norm': '0.5156', 'learning_rate': '9.69e-08', 'entropy': '7.678', 'num_tokens': '3.864e+06', 'mean_token_accuracy': '0.08472', 'epoch': '1.92'}
+{'loss': '7.739', 'grad_norm': '0.4121', 'learning_rate': '3.731e-11', 'entropy': '7.687', 'num_tokens': '4.027e+06', 'mean_token_accuracy': '0.08438', 'epoch': '2'}
+{'train_runtime': '1.796e+04', 'train_samples_per_second': '1.114', 'train_steps_per_second': '0.07', 'train_loss': '8.184', 'epoch': '2'}
+
+=== Stage 1 training complete ===
+Adapter checkpoint saved to: checkpoints/stage1/final_adapter
+This checkpoint is the starting point for Stage 2.
+=== Job finished: Tue Apr  7 19:28:21 CDT 2026 ===

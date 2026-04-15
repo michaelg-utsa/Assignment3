@@ -1,0 +1,43 @@
+=== Job started: Mon Apr 13 16:11:48 CDT 2026 ===
+Node: gpu021
+Job ID: 727228
+=== Starting inference ===
+Loading eval datasets...
+  Alpaca eval: 100 examples
+  JSON eval:   100 examples
+
+==================================================
+Checkpoint: checkpoint0_base
+==================================================
+
+Generating Alpaca eval responses...
+  Saved 100 responses → /work/vkr444/assignment3/outputs/checkpoint0_base_alpaca.jsonl
+
+Generating JSON eval responses...
+  Saved 100 responses → /work/vkr444/assignment3/outputs/checkpoint0_base_json.jsonl
+
+==================================================
+Checkpoint: checkpoint1_alpaca
+==================================================
+  Loading adapter: /work/vkr444/assignment3/checkpoints/stage1/final_adapter
+
+Generating Alpaca eval responses...
+  Saved 100 responses → /work/vkr444/assignment3/outputs/checkpoint1_alpaca_alpaca.jsonl
+
+Generating JSON eval responses...
+  Saved 100 responses → /work/vkr444/assignment3/outputs/checkpoint1_alpaca_json.jsonl
+
+==================================================
+Checkpoint: checkpoint2_json
+==================================================
+  Loading adapter: /work/vkr444/assignment3/checkpoints/stage2/final_adapter
+
+Generating Alpaca eval responses...
+  Saved 100 responses → /work/vkr444/assignment3/outputs/checkpoint2_json_alpaca.jsonl
+
+Generating JSON eval responses...
+  Saved 100 responses → /work/vkr444/assignment3/outputs/checkpoint2_json_json.jsonl
+
+=== Inference complete ===
+All outputs saved to: /work/vkr444/assignment3/outputs
+=== Job finished: Mon Apr 13 21:03:27 CDT 2026 ===

@@ -1,0 +1,22 @@
+/var/spool/slurm/d/job724279/slurm_script: line 32: cd: /home/vkr444/assignment3: No such file or directory
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Generating train split:   0%|          | 0/51760 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 51760/51760 [00:00<00:00, 89273.54 examples/s]Generating train split: 100%|██████████| 51760/51760 [00:00<00:00, 88843.24 examples/s]
+This model config has set a `rope_parameters['original_max_position_embeddings']` field, to be used together with `max_position_embeddings` to determine a scaling factor. Please set the `factor` field of `rope_parameters`with this ratio instead -- we recommend the use of this field over `original_max_position_embeddings`, as it is compatible with most model architectures.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+A new version of the following files was downloaded from https://huggingface.co/microsoft/Phi-3.5-mini-instruct:
+- configuration_phi3.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+A new version of the following files was downloaded from https://huggingface.co/microsoft/Phi-3.5-mini-instruct:
+- modeling_phi3.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+`flash-attention` package not found, consider installing for better performance: No module named 'flash_attn'.
+Current `flash-attention` does not support `window_size`. Either upgrade or use `attn_implementation='eager'`.
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files:  50%|█████     | 1/2 [00:58<00:58, 58.28s/it]Fetching 2 files: 100%|██████████| 2/2 [00:58<00:00, 29.14s/it]
+Loading weights:   0%|          | 0/195 [00:00<?, ?it/s]Loading weights:   1%|          | 2/195 [00:00<00:17, 10.90it/s]Loading weights:   2%|▏         | 4/195 [00:00<00:18, 10.19it/s]Loading weights:   6%|▌         | 11/195 [00:00<00:07, 24.96it/s]Loading weights:  10%|▉         | 19/195 [00:00<00:04, 39.34it/s]Loading weights:  13%|█▎        | 26/195 [00:00<00:03, 45.01it/s]Loading weights:  17%|█▋        | 34/195 [00:00<00:03, 51.70it/s]Loading weights:  21%|██        | 41/195 [00:01<00:03, 50.92it/s]Loading weights:  25%|██▌       | 49/195 [00:01<00:02, 57.37it/s]Loading weights:  29%|██▊       | 56/195 [00:01<00:02, 57.28it/s]Loading weights:  33%|███▎      | 64/195 [00:01<00:02, 60.07it/s]Loading weights:  36%|███▋      | 71/195 [00:01<00:02, 56.53it/s]Loading weights:  41%|████      | 79/195 [00:01<00:01, 61.39it/s]Loading weights:  44%|████▍     | 86/195 [00:01<00:01, 60.04it/s]Loading weights:  48%|████▊     | 94/195 [00:01<00:01, 62.00it/s]Loading weights:  52%|█████▏    | 101/195 [00:02<00:01, 57.87it/s]Loading weights:  56%|█████▌    | 109/195 [00:02<00:01, 62.31it/s]Loading weights:  59%|█████▉    | 116/195 [00:02<00:01, 60.69it/s]Loading weights:  64%|██████▎   | 124/195 [00:02<00:01, 62.43it/s]Loading weights:  67%|██████▋   | 131/195 [00:02<00:01, 57.66it/s]Loading weights:  70%|███████   | 137/195 [00:02<00:00, 58.21it/s]Loading weights:  74%|███████▍  | 145/195 [00:02<00:00, 62.68it/s]Loading weights:  78%|███████▊  | 152/195 [00:02<00:00, 60.80it/s]Loading weights:  82%|████████▏ | 160/195 [00:02<00:00, 62.45it/s]Loading weights:  86%|████████▌ | 167/195 [00:03<00:00, 57.95it/s]Loading weights:  90%|████████▉ | 175/195 [00:03<00:00, 62.32it/s]Loading weights:  93%|█████████▎| 182/195 [00:03<00:00, 60.58it/s]Loading weights:  97%|█████████▋| 190/195 [00:03<00:00, 62.22it/s]Loading weights: 100%|██████████| 195/195 [00:03<00:00, 55.33it/s]
+`logging_dir` is deprecated and will be removed in v5.2. Please set `TENSORBOARD_LOGGING_DIR` instead.
+Traceback (most recent call last):
+  File "/work/vkr444/assignment3/train_stage1.py", line 161, in <module>
+    main()
+  File "/work/vkr444/assignment3/train_stage1.py", line 138, in main
+    trainer = SFTTrainer(
+TypeError: SFTTrainer.__init__() got an unexpected keyword argument 'tokenizer'

@@ -1,0 +1,56 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+This model config has set a `rope_parameters['original_max_position_embeddings']` field, to be used together with `max_position_embeddings` to determine a scaling factor. Please set the `factor` field of `rope_parameters`with this ratio instead -- we recommend the use of this field over `original_max_position_embeddings`, as it is compatible with most model architectures.
+`flash-attention` package not found, consider installing for better performance: No module named 'flash_attn'.
+Current `flash-attention` does not support `window_size`. Either upgrade or use `attn_implementation='eager'`.
+Loading weights:   0%|          | 0/195 [00:00<?, ?it/s]Loading weights:   1%|          | 1/195 [00:00<00:27,  7.05it/s]Loading weights:   1%|          | 2/195 [00:00<00:26,  7.35it/s]Loading weights:   2%|▏         | 4/195 [00:00<00:21,  8.93it/s]Loading weights:   5%|▌         | 10/195 [00:00<00:08, 22.01it/s]Loading weights:   8%|▊         | 16/195 [00:00<00:06, 28.98it/s]Loading weights:  11%|█         | 21/195 [00:00<00:05, 34.21it/s]Loading weights:  13%|█▎        | 25/195 [00:00<00:05, 33.75it/s]Loading weights:  15%|█▍        | 29/195 [00:01<00:04, 34.61it/s]Loading weights:  18%|█▊        | 35/195 [00:01<00:04, 38.65it/s]Loading weights:  21%|██        | 41/195 [00:01<00:03, 41.73it/s]Loading weights:  24%|██▍       | 47/195 [00:01<00:03, 43.92it/s]Loading weights:  27%|██▋       | 53/195 [00:01<00:03, 45.09it/s]Loading weights:  30%|███       | 59/195 [00:01<00:02, 46.41it/s]Loading weights:  33%|███▎      | 65/195 [00:01<00:02, 47.38it/s]Loading weights:  36%|███▋      | 71/195 [00:01<00:02, 48.02it/s]Loading weights:  39%|███▉      | 77/195 [00:02<00:02, 48.51it/s]Loading weights:  43%|████▎     | 83/195 [00:02<00:02, 48.94it/s]Loading weights:  46%|████▌     | 89/195 [00:02<00:02, 49.16it/s]Loading weights:  49%|████▊     | 95/195 [00:02<00:02, 49.42it/s]Loading weights:  52%|█████▏    | 101/195 [00:02<00:01, 49.61it/s]Loading weights:  55%|█████▍    | 107/195 [00:02<00:01, 49.62it/s]Loading weights:  58%|█████▊    | 113/195 [00:02<00:01, 50.29it/s]Loading weights:  61%|██████    | 119/195 [00:02<00:01, 50.70it/s]Loading weights:  64%|██████▍   | 125/195 [00:03<00:01, 51.04it/s]Loading weights:  67%|██████▋   | 131/195 [00:03<00:01, 51.36it/s]Loading weights:  70%|███████   | 137/195 [00:03<00:01, 51.58it/s]Loading weights:  73%|███████▎  | 143/195 [00:03<00:01, 51.68it/s]Loading weights:  76%|███████▋  | 149/195 [00:03<00:00, 51.60it/s]Loading weights:  79%|███████▉  | 155/195 [00:03<00:00, 51.63it/s]Loading weights:  83%|████████▎ | 161/195 [00:03<00:00, 51.66it/s]Loading weights:  86%|████████▌ | 167/195 [00:03<00:00, 51.66it/s]Loading weights:  89%|████████▊ | 173/195 [00:03<00:00, 51.65it/s]Loading weights:  92%|█████████▏| 179/195 [00:04<00:00, 51.66it/s]Loading weights:  95%|█████████▍| 185/195 [00:04<00:00, 51.63it/s]Loading weights:  98%|█████████▊| 191/195 [00:04<00:00, 51.60it/s]Loading weights: 100%|██████████| 195/195 [00:04<00:00, 45.17it/s]
+Traceback (most recent call last):
+  File "/home/vkr444/.conda/envs/llm_finetune/lib/python3.10/site-packages/huggingface_hub/utils/_http.py", line 761, in hf_raise_for_status
+    response.raise_for_status()
+  File "/home/vkr444/.conda/envs/llm_finetune/lib/python3.10/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://huggingface.co/checkpoints/stage1/resolve/main/adapter_config.json'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/vkr444/.conda/envs/llm_finetune/lib/python3.10/site-packages/peft/config.py", line 317, in _get_peft_type
+    config_file = hf_hub_download(
+  File "/home/vkr444/.conda/envs/llm_finetune/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py", line 88, in _inner_fn
+    return fn(*args, **kwargs)
+  File "/home/vkr444/.conda/envs/llm_finetune/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 995, in hf_hub_download
+    return _hf_hub_download_to_cache_dir(
+  File "/home/vkr444/.conda/envs/llm_finetune/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 1146, in _hf_hub_download_to_cache_dir
+    _raise_on_head_call_error(head_call_error, force_download, local_files_only)
+  File "/home/vkr444/.conda/envs/llm_finetune/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 1778, in _raise_on_head_call_error
+    raise head_call_error
+  File "/home/vkr444/.conda/envs/llm_finetune/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 1665, in _get_metadata_or_catch_error
+    metadata = get_hf_file_metadata(
+  File "/home/vkr444/.conda/envs/llm_finetune/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py", line 88, in _inner_fn
+    return fn(*args, **kwargs)
+  File "/home/vkr444/.conda/envs/llm_finetune/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 1587, in get_hf_file_metadata
+    response = _httpx_follow_relative_redirects_with_backoff(
+  File "/home/vkr444/.conda/envs/llm_finetune/lib/python3.10/site-packages/huggingface_hub/utils/_http.py", line 692, in _httpx_follow_relative_redirects_with_backoff
+    hf_raise_for_status(response)
+  File "/home/vkr444/.conda/envs/llm_finetune/lib/python3.10/site-packages/huggingface_hub/utils/_http.py", line 847, in hf_raise_for_status
+    raise repo_err from e
+huggingface_hub.errors.RepositoryNotFoundError: 401 Client Error. (Request ID: Root=1-69da6b0f-0ca1301c09e1b5ac286105c3;bf9c03c1-074d-4e51-9254-98d55fe7be03)
+
+Repository Not Found for url: https://huggingface.co/checkpoints/stage1/resolve/main/adapter_config.json.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated and your token has the required permissions.
+For more details, see https://huggingface.co/docs/huggingface_hub/authentication
+Invalid username or password.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/work/vkr444/assignment3/train_stage2.py", line 156, in <module>
+    main()
+  File "/work/vkr444/assignment3/train_stage2.py", line 95, in main
+    model = PeftModel.from_pretrained(
+  File "/home/vkr444/.conda/envs/llm_finetune/lib/python3.10/site-packages/peft/peft_model.py", line 459, in from_pretrained
+    config = PEFT_TYPE_TO_CONFIG_MAPPING[PeftConfig._get_peft_type(model_id, **hf_kwargs)].from_pretrained(
+  File "/home/vkr444/.conda/envs/llm_finetune/lib/python3.10/site-packages/peft/config.py", line 323, in _get_peft_type
+    raise ValueError(f"Can't find '{CONFIG_NAME}' at '{model_id}'")
+ValueError: Can't find 'adapter_config.json' at 'checkpoints/stage1'

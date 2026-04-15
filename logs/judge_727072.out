@@ -1,0 +1,59 @@
+=== Job started: Mon Apr 13 06:32:07 CDT 2026 ===
+Node: c004
+Job ID: 727072
+=== Starting judge evaluation ===
+
+── checkpoint0_base_vs_checkpoint1_alpaca_alpaca (100 pairs) ──
+  Could not parse judge response for prompt 58
+  Could not parse judge response for prompt 82
+
+── checkpoint0_base_vs_checkpoint1_alpaca_json (100 pairs) ──
+  Could not parse judge response for prompt 63
+
+── checkpoint1_alpaca_vs_checkpoint2_json_alpaca (100 pairs) ──
+  Could not parse judge response for prompt 51
+  Could not parse judge response for prompt 82
+
+── checkpoint1_alpaca_vs_checkpoint2_json_json (100 pairs) ──
+  Could not parse judge response for prompt 63
+  Could not parse judge response for prompt 67
+
+── checkpoint0_base_vs_checkpoint2_json_alpaca (100 pairs) ──
+  Could not parse judge response for prompt 82
+
+── checkpoint0_base_vs_checkpoint2_json_json (100 pairs) ──
+  Could not parse judge response for prompt 63
+  Could not parse judge response for prompt 67
+
+=== Judge evaluation complete ===
+Results saved to: /work/vkr444/assignment3/outputs/judge_results.jsonl
+Summary saved to: /work/vkr444/assignment3/outputs/judge_summary.json
+
+================================================================================
+JUDGE SUMMARY
+================================================================================
+
+checkpoint0_base vs checkpoint1_alpaca [alpaca]
+  Win rate A: 39.8%  |  Win rate B: 41.8%  |  Ties: 18.4%
+  Avg score A: 4.64  |  Avg score B: 4.48
+
+checkpoint0_base vs checkpoint1_alpaca [json]
+  Win rate A: 29.3%  |  Win rate B: 23.2%  |  Ties: 47.5%
+  Avg score A: 4.64  |  Avg score B: 4.37
+
+checkpoint1_alpaca vs checkpoint2_json [alpaca]
+  Win rate A: 14.3%  |  Win rate B: 16.3%  |  Ties: 69.4%
+  Avg score A: 4.62  |  Avg score B: 4.30
+
+checkpoint1_alpaca vs checkpoint2_json [json]
+  Win rate A: 21.4%  |  Win rate B: 18.4%  |  Ties: 60.2%
+  Avg score A: 4.64  |  Avg score B: 4.00
+
+checkpoint0_base vs checkpoint2_json [alpaca]
+  Win rate A: 43.4%  |  Win rate B: 41.4%  |  Ties: 15.2%
+  Avg score A: 4.62  |  Avg score B: 4.33
+
+checkpoint0_base vs checkpoint2_json [json]
+  Win rate A: 25.5%  |  Win rate B: 31.6%  |  Ties: 42.9%
+  Avg score A: 4.74  |  Avg score B: 4.33
+=== Job finished: Mon Apr 13 07:25:06 CDT 2026 ===

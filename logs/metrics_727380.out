@@ -1,0 +1,61 @@
+=== Job started: Mon Apr 13 22:00:04 CDT 2026 ===
+Node: c018
+Job ID: 727380
+=== Starting metrics evaluation ===
+
+==================================================
+Evaluating: checkpoint0_base
+==================================================
+  Computing Alpaca metrics...
+  Computing BERTScore (this may take a moment)...
+    ROUGE-L:     0.208
+    BERTScore:   0.8627
+    Avg length:  252.3 tokens
+  Computing JSON metrics...
+    JSON validity:   13.0%
+    Schema comply:   12.0%
+    Exact match:     7.0%
+    Field F1:        0.9699
+    Error types:     {'mismatched_braces': 43, 'other_syntax_error': 37, 'python_literals': 6, 'mismatched_brackets': 1}
+
+==================================================
+Evaluating: checkpoint1_alpaca
+==================================================
+  Computing Alpaca metrics...
+  Computing BERTScore (this may take a moment)...
+    ROUGE-L:     0.2067
+    BERTScore:   0.862
+    Avg length:  259.0 tokens
+  Computing JSON metrics...
+    JSON validity:   17.0%
+    Schema comply:   16.0%
+    Exact match:     9.0%
+    Field F1:        0.9770
+    Error types:     {'mismatched_braces': 47, 'other_syntax_error': 29, 'python_literals': 6, 'mismatched_brackets': 1}
+
+==================================================
+Evaluating: checkpoint2_json
+==================================================
+  Computing Alpaca metrics...
+  Computing BERTScore (this may take a moment)...
+    ROUGE-L:     0.2067
+    BERTScore:   0.862
+    Avg length:  259.0 tokens
+  Computing JSON metrics...
+    JSON validity:   17.0%
+    Schema comply:   16.0%
+    Exact match:     9.0%
+    Field F1:        0.9770
+    Error types:     {'mismatched_braces': 47, 'other_syntax_error': 29, 'python_literals': 6, 'mismatched_brackets': 1}
+
+=== Metrics saved to: /work/vkr444/assignment3/outputs/metrics_results.json ===
+
+======================================================================
+SUMMARY TABLE
+======================================================================
+Checkpoint                 ROUGE-L  BERTScore  JSON Valid  Exact Match
+----------------------------------------------------------------------
+checkpoint0_base            0.2080     0.8627       13.0%         7.0%
+checkpoint1_alpaca          0.2067     0.8620       17.0%         9.0%
+checkpoint2_json            0.2067     0.8620       17.0%         9.0%
+=== Job finished: Mon Apr 13 22:06:05 CDT 2026 ===

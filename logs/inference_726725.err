@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/work/vkr444/assignment3/inference.py", line 28, in <module>
+    DynamicCache.get_usable_length = _get_usable_length
+NameError: name '_get_usable_length' is not defined

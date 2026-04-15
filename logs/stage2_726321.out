@@ -1,0 +1,16 @@
+=== Job started: Sat Apr 11 11:14:28 CDT 2026 ===
+Node: gpu014
+Job ID: 726321
+CUDA available: True
+GPU: Tesla V100S-PCIE-32GB
+=== Starting Stage 2 training ===
+=== Stage 2: Teacher-Generated JSON Fine-Tuning ===
+Base checkpoint : /work/vkr444/assignment3/checkpoints/stage1/final_adapter
+Epochs: 2, LR: 2e-05
+
+Loading training data from: data/teacher_json_dataset.jsonl
+Training examples: 125
+
+Loading base model: microsoft/Phi-3.5-mini-instruct
+Loading Stage 1 adapter from: /work/vkr444/assignment3/checkpoints/stage1/final_adapter
+=== Job finished: Sat Apr 11 11:15:01 CDT 2026 ===

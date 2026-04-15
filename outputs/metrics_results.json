@@ -1,0 +1,73 @@
+{
+  "checkpoint0_base": {
+    "alpaca": {
+      "rouge1": 0.3365,
+      "rouge2": 0.1427,
+      "rougeL": 0.208,
+      "bert_score_f1": 0.8627,
+      "avg_output_length": 252.3,
+      "task_completion_rate": 1.0,
+      "n": 100
+    },
+    "json": {
+      "json_validity_rate": 0.13,
+      "schema_compliance_rate": 0.12,
+      "exact_match_accuracy": 0.07,
+      "field_level_f1": 0.9699,
+      "error_taxonomy": {
+        "mismatched_braces": 43,
+        "other_syntax_error": 37,
+        "python_literals": 6,
+        "mismatched_brackets": 1
+      },
+      "n": 100
+    }
+  },
+  "checkpoint1_alpaca": {
+    "alpaca": {
+      "rouge1": 0.3331,
+      "rouge2": 0.1424,
+      "rougeL": 0.2067,
+      "bert_score_f1": 0.862,
+      "avg_output_length": 259.0,
+      "task_completion_rate": 1.0,
+      "n": 100
+    },
+    "json": {
+      "json_validity_rate": 0.17,
+      "schema_compliance_rate": 0.16,
+      "exact_match_accuracy": 0.09,
+      "field_level_f1": 0.977,
+      "error_taxonomy": {
+        "mismatched_braces": 47,
+        "other_syntax_error": 29,
+        "python_literals": 6,
+        "mismatched_brackets": 1
+      },
+      "n": 100
+    }
+  },
+  "checkpoint2_json": {
+    "alpaca": {
+      "rouge1": 0.3369,
+      "rouge2": 0.1411,
+      "rougeL": 0.2111,
+      "bert_score_f1": 0.8619,
+      "avg_output_length": 260.3,
+      "task_completion_rate": 1.0,
+      "n": 100
+    },
+    "json": {
+      "json_validity_rate": 0.18,
+      "schema_compliance_rate": 0.17,
+      "exact_match_accuracy": 0.1,
+      "field_level_f1": 0.9629,
+      "error_taxonomy": {
+        "mismatched_braces": 40,
+        "other_syntax_error": 32,
+        "python_literals": 10
+      },
+      "n": 100
+    }
+  }
+}

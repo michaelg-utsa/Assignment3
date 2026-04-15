@@ -1,0 +1,14 @@
+=== Job started: Sun Apr 12 10:32:37 CDT 2026 ===
+Node: gpu006
+Job ID: 726722
+=== Starting inference ===
+Loading eval datasets...
+  Alpaca eval: 100 examples
+  JSON eval:   100 examples
+
+==================================================
+Checkpoint: checkpoint0_base
+==================================================
+
+Generating Alpaca eval responses...
+=== Job finished: Sun Apr 12 10:33:04 CDT 2026 ===

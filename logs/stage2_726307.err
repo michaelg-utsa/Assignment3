@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/work/vkr444/assignment3/train_stage2.py", line 156, in <module>
+    main()
+  File "/work/vkr444/assignment3/train_stage2.py", line 82, in main
+    tokenizer = AutoTokenizer.from_pretrained(s2["base_checkpoint"])
+  File "/home/vkr444/.conda/envs/llm_finetune/lib/python3.10/site-packages/transformers/models/auto/tokenization_auto.py", line 817, in from_pretrained
+    return tokenizer_class.from_pretrained(pretrained_model_name_or_path, *inputs, **kwargs)
+  File "/home/vkr444/.conda/envs/llm_finetune/lib/python3.10/site-packages/transformers/tokenization_utils_base.py", line 1721, in from_pretrained
+    return cls._from_pretrained(
+  File "/home/vkr444/.conda/envs/llm_finetune/lib/python3.10/site-packages/transformers/tokenization_utils_base.py", line 1910, in _from_pretrained
+    tokenizer = cls(*init_inputs, **init_kwargs)
+  File "/home/vkr444/.conda/envs/llm_finetune/lib/python3.10/site-packages/transformers/tokenization_utils_tokenizers.py", line 376, in __init__
+    raise ValueError(
+ValueError: Couldn't instantiate the backend tokenizer from one of: 
+(1) a `tokenizers` library serialization file, 
+(2) a slow tokenizer instance to convert or 
+(3) an equivalent slow tokenizer class to instantiate and convert. 
+You need to have sentencepiece or tiktoken installed to convert a slow tokenizer to a fast one.

@@ -1,0 +1,21 @@
+The cache for model files in Transformers v4.22.0 has been updated. Migrating your old cache. This is a one-time only operation. You can interrupt this and resume the migration later on by calling `transformers.utils.move_cache()`.
+0it [00:00, ?it/s]0it [00:00, ?it/s]
+`flash-attention` package not found, consider installing for better performance: No module named 'flash_attn'.
+Current `flash-attention` does not support `window_size`. Either upgrade or use `attn_implementation='eager'`.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:46<00:46, 46.49s/it]Loading checkpoint shards: 100%|██████████| 2/2 [01:12<00:00, 34.51s/it]Loading checkpoint shards: 100%|██████████| 2/2 [01:12<00:00, 36.30s/it]
+Traceback (most recent call last):
+  File "/work/vkr444/assignment3/inference.py", line 219, in <module>
+    main()
+  File "/work/vkr444/assignment3/inference.py", line 188, in main
+    model, tokenizer = load_model(
+  File "/work/vkr444/assignment3/inference.py", line 63, in load_model
+    model = AutoModelForCausalLM.from_pretrained(
+  File "/home/vkr444/.conda/envs/llm_finetune/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 559, in from_pretrained
+    return model_class.from_pretrained(
+  File "/home/vkr444/.conda/envs/llm_finetune/lib/python3.10/site-packages/transformers/modeling_utils.py", line 4015, in from_pretrained
+    dispatch_model(model, **device_map_kwargs)
+  File "/home/vkr444/.conda/envs/llm_finetune/lib/python3.10/site-packages/accelerate/big_modeling.py", line 512, in dispatch_model
+    model.to(device)
+  File "/home/vkr444/.conda/envs/llm_finetune/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2861, in to
+    raise ValueError(
+ValueError: `.to` is not supported for `4-bit` or `8-bit` bitsandbytes models. Please use the model as it is, since the model has already been set to the correct devices and casted to the correct `dtype`.

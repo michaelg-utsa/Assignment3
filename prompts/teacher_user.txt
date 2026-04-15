@@ -1,0 +1,6 @@
+{instruction}
+
+Input:
+{input}
+
+Respond with only the JSON — no explanation, no markdown, no prose.
